@@ -83,7 +83,7 @@ st.write("### Enter Specifications to Predict the Price of a Smartphone")
 
 # ---------------- LOAD MODEL ---------------- #
 
-model = joblib.load("Cellphone_price_prediction_model.pkl")
+model = joblib.load("cellphone_price_prediction_model.pkl")
 scaler = joblib.load("scaler.pkl")
 
 # ---------------- INPUTS ---------------- #
